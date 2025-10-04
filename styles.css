@@ -1,0 +1,52 @@
+body{
+    background-color: #45a049;
+}
+header{
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+    color: beige;
+    text-align: center;
+}
+
+.navbar{
+
+    justify-content: center;
+    gap: 50px;
+    text-align: center;
+}
+.navbar a{
+    background-color: rgb(104, 133, 24);
+    color: #000;
+    font-weight: 200%;
+    padding: 15px 30px;           
+    border-radius: 15px;                      
+    font-size: 16px; 
+}
+.navbar a:hover{
+    background-color: #45a049; /* warna berubah saat hover */
+    color: yellow;
+}
+.navbar a:active{
+    background-color: red;
+    color: blue;
+
+}
+article{
+    background-color:gray;
+    color: black;
+    margin: 20px;
+    padding: 5%;
+}
+.sidebar {
+  background-color:gray;
+  padding: 15px;
+  width: 250px;
+}
+.sidebar li:hover{
+    color:red;
+}
+footer{
+    background-color: #000;
+    color:white;
+    text-align: center;
+}
